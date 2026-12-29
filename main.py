@@ -1,4 +1,3 @@
-"""Script untuk menyalin file PREDICTED.json dari /bot ke /output."""
 
 import shutil
 from pathlib import Path
